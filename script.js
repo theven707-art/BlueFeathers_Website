@@ -656,9 +656,9 @@ window.prepareBooking = async function () {
 📱 Contact: ${contact}
 
 💰 Total Amount: Rs. ${totalAmount}
-🏦 Bank: Pan Asia Moratuwa
-💳 Account: 202410031579
-👤 Name: S D Nawaratne
+🏦 Bank: Pan Asia Moratuwa Branch
+💳 Account: 102411000881
+👤 Name: Blue Feathers
 
 *Booking Status: PENDING*
 Please verify payment to Confirm.`;
